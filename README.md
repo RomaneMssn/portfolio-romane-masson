@@ -12,6 +12,6 @@ Dans **Settings > Pages**, sélectionner **Deploy from a branch**, puis la branc
 - Les images sont les fichiers `assets-…`, les vidéos les fichiers `media-…`, à la racine du dépôt.
 - La présentation se trouve dans `index.html`, `style.css` et `script.js`.
 
-Cette version est indépendante de ChatGPT et ne contient pas la page d’administration privée : GitHub Pages ne prend pas en charge les fonctions serveur de celle-ci. Les contenus seront publics dès la mise en ligne.
+Ce portfolio est hébergé sur GitHub Pages. Les modifications s’effectuent dans les fichiers du dépôt. Les contenus sont publics.
 
 Les projets présentés restent des travaux académiques réalisés en équipe, ou des expériences professionnelles décrites dans le portfolio. Les droits des créations de groupe et des marques restent à leurs titulaires.
