@@ -1,0 +1,391 @@
+{
+  "data": {
+    "profile": {
+      "name": "Romane Masson",
+      "heroLine1": "Le sport",
+      "heroLine2": "se vit.",
+      "heroLine3": "Il se raconte.",
+      "intro": "Je suis Romane, cheffe de projet communication, passionnée par les récits sportifs, les médias et la création de contenus.",
+      "availability": "Disponible en CDI dès le 1er janvier 2027",
+      "photo": "./assets-romane.png",
+      "heroImage": "./assets-track.jpg",
+      "email": "masson.romane20@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/romane-masson/",
+      "cv": "",
+      "about": "J’aime les histoires qui rassemblent, les idées qui captent l’attention et les contenus qui donnent envie de réagir. Diplômée d’un master en communication et marketing de l’entertainment à l’ESP, je mets ma culture média et ma passion du sport au service de projets créatifs.",
+      "contact": "Envie d’échanger autour d’un projet, d’une idée ou d’une opportunité dans le sport et les médias ?"
+    },
+    "stats": [
+      {
+        "number": "150+",
+        "label": "campagnes pilotées chez Reworld Media"
+      },
+      {
+        "number": "2",
+        "label": "compétitions créatives remportées à l’école"
+      },
+      {
+        "number": "19/20",
+        "label": "à la soutenance de mon livre blanc"
+      },
+      {
+        "number": "M2",
+        "label": "Communication & Marketing de l’Entertainment"
+      }
+    ],
+    "projects": [
+      {
+        "id": "tf1",
+        "title": "TF1 · Cat’s Eyes",
+        "subtitle": "Lancement de la saison 2 — campagne 360°",
+        "category": "Compétition ESP × Groupe TF1 · Entertainment",
+        "result": "1re place · Compétition TF1",
+        "visualTitle": "CAT'S\nEYES.",
+        "visualLabel": "TF1",
+        "theme": "tf1",
+        "cover": "./assets-cats-eyes-cover.jpg",
+        "media": [
+          {
+            "url": "./media-c9911c9b-4280-43ad-8d97-962d3d8be8b4.mp4",
+            "title": "Vidéo case — réalisation collective de L’Ambassade (2 min 16)",
+            "type": "video"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Le brief",
+            "text": "Dans le cadre d’une compétition de dernière année de mastère à l’ESP, le Groupe TF1 nous a confié un brief : imaginer le lancement de la deuxième saison de Cat’s Eyes et faire de son retour à l’écran un événement pop culture."
+          },
+          {
+            "title": "Notre big idea — De la fiction à la réalité",
+            "text": "Avec notre équipe L’Ambassade, nous avons imaginé une campagne immersive : les trois héroïnes semblent sortir de la série et investir le quotidien du public. La Tour TF1 devient le point culminant de cette fiction, avec une mise en scène de leur passage et la disparition symbolique du chiffre 1 du logo."
+          },
+          {
+            "title": "La stratégie 360°",
+            "text": "Nous avons construit une recommandation qui associe social media, affichage, DOOH, influence, médias et événementiel. Les canaux deviennent autant de points de contact pour éveiller la curiosité, raconter l’histoire et encourager la participation du public."
+          },
+          {
+            "title": "Ma contribution",
+            "text": "J’ai travaillé sur la conception événementielle, le budget, les visuels générés avec l’IA, le support de présentation et la réalisation du vidéo case, en collaboration avec mon équipe."
+          },
+          {
+            "title": "De la compétition au monde réel",
+            "text": "Nous avons présenté notre recommandation devant le jury dans la Tour TF1 et remporté la compétition. En octobre 2026, l’ESP a raconté comment un dispositif Cat’s Eyes aperçu sur la Tour TF1 faisait écho à notre concept étudiant, un an après le pitch."
+          }
+        ],
+        "articleUrl": "https://espub.org/projets-etudiants/brief-tf1-cats-eyes-an-apres/",
+        "articleLabel": "Lire l’article de l’ESP — 30 octobre 2026"
+      },
+      {
+        "id": "cultiv",
+        "title": "Cultiv",
+        "subtitle": "Branding, acquisition & activation",
+        "category": "Compétition académique · Brand activation",
+        "result": "1re place sur 48 équipes",
+        "visualTitle": "La Fabrique\nde l’Extraordinaire.",
+        "visualLabel": "CULTIV",
+        "theme": "cultiv",
+        "cover": "./assets-cultiv-10.jpg",
+        "media": [
+          {
+            "url": "./assets-cultiv-1.jpg",
+            "title": "Recommandation stratégique — couverture",
+            "type": "image"
+          },
+          {
+            "url": "./assets-cultiv-14.jpg",
+            "title": "Proposition de feed Instagram",
+            "type": "image"
+          },
+          {
+            "url": "./assets-cultiv-17.jpg",
+            "title": "Focus post — La Fabrique à histoires",
+            "type": "image"
+          },
+          {
+            "url": "./assets-cultiv-19.jpg",
+            "title": "Focus post — La Fabrique à souvenirs",
+            "type": "image"
+          },
+          {
+            "url": "./assets-cultiv-34.jpg",
+            "title": "Proposition de bannière digitale",
+            "type": "image"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Le brief",
+            "text": "Comment Cultiv, marque de cosmétiques valorisant l’agriculture, peut-elle mettre en avant son innovation tout en développant une identité de marque forte ? Notre défi : retranscrire son ADN par un graphisme impactant et augmenter le trafic sur son site."
+          },
+          {
+            "title": "Notre idée créative",
+            "text": "« La Fabrique de l’Extraordinaire » : transformer des ingrédients ordinaires en produits extraordinaires. Un territoire de marque décliné en univers visuel, en contenus et en expériences."
+          },
+          {
+            "title": "Social media & activation",
+            "text": "Nous avons imaginé un nouveau feed Instagram, des formats « La Fabrique à histoires » et « La Fabrique à souvenirs », des activations d’influence et des événements autour de la nature et de la terre nourricière."
+          },
+          {
+            "title": "Acquisition & diffusion",
+            "text": "La recommandation associe Instagram et Facebook, SEO, SEA, SMA, display, partenariats, calendrier et budget prévisionnel. Un projet collectif d’école, classé 1er sur 48 équipes."
+          }
+        ]
+      },
+      {
+        "id": "stade",
+        "title": "Stade Toulousain",
+        "subtitle": "Recommandation RSE & engagement",
+        "category": "Projet académique · Sport & RSE",
+        "result": "19/20",
+        "visualTitle": "LE SPORT\nA DU SENS.",
+        "visualLabel": "STADE TOULOUSAIN",
+        "theme": "stade",
+        "cover": "./assets-stade-45.jpg",
+        "media": [
+          {
+            "url": "./assets-stade-1.jpg",
+            "title": "Couverture du dossier RSE",
+            "type": "image"
+          },
+          {
+            "url": "./assets-stade-42.jpg",
+            "title": "Le principe de co-création",
+            "type": "image"
+          },
+          {
+            "url": "./assets-stade-45.jpg",
+            "title": "Illustration du ballon",
+            "type": "image"
+          },
+          {
+            "url": "./assets-stade-46.jpg",
+            "title": "Parcours de l’activation solidaire",
+            "type": "image"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Le brief",
+            "text": "Analyser les engagements sociétaux du Stade Toulousain et imaginer une nouvelle activation RSE en cohérence avec les valeurs du club."
+          },
+          {
+            "title": "Notre concept",
+            "text": "« Quand chaque ballon devient un souffle d’espoir » : proposer la co-création d’un ballon de rugby unique par des personnes touchées par le cancer, avec l’accompagnement d’un artiste et d’un fabricant de ballons éco-responsables."
+          },
+          {
+            "title": "Une activation solidaire",
+            "text": "Notre proposition articule des ateliers participatifs, une rencontre avec un joueur, la fabrication du ballon, une exposition à Ernest-Wallon et une vente solidaire. La communication autour du projet vise à valoriser les participants et à créer du lien."
+          },
+          {
+            "title": "Résultat académique",
+            "text": "Recommandation de groupe notée 19/20. Les visuels présentent un projet envisagé, et non une opération effectivement déployée par le club."
+          }
+        ]
+      },
+      {
+        "id": "mastercard",
+        "title": "Mastercard",
+        "subtitle": "Analyse de stratégie & sponsoring sportif",
+        "category": "Projet académique · Marketing sportif",
+        "result": "",
+        "visualTitle": "SPORT\nMARKETING.",
+        "visualLabel": "MASTERCARD",
+        "theme": "mastercard",
+        "cover": "./assets-mastercard-1.jpg",
+        "media": [
+          {
+            "url": "./assets-mastercard-9.jpg",
+            "title": "Partenariats et activations — football",
+            "type": "image"
+          },
+          {
+            "url": "./assets-mastercard-11.jpg",
+            "title": "Partenariats et activations — rugby",
+            "type": "image"
+          },
+          {
+            "url": "./assets-mastercard-16.jpg",
+            "title": "Sponsoring — Formule 1",
+            "type": "image"
+          },
+          {
+            "url": "./assets-mastercard-19.jpg",
+            "title": "Partenariats — esport",
+            "type": "image"
+          },
+          {
+            "url": "./assets-mastercard-24.jpg",
+            "title": "Analyse de campagne — storytelling",
+            "type": "image"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Le projet",
+            "text": "Étudier la stratégie de marketing sportif de Mastercard, avec son territoire de marque « Priceless » et sa promesse d’expériences mémorables."
+          },
+          {
+            "title": "Une présence multisports",
+            "text": "Analyse de ses partenariats et activations : football, rugby, tennis, Formule 1, golf et esport. Le dossier étudie notamment les expériences exclusives, l’accès aux coulisses et les contenus digitaux."
+          },
+          {
+            "title": "Storytelling & engagement",
+            "text": "Décryptage de campagnes associant sportifs, histoires personnelles et émotion, ainsi que des engagements de la marque autour de l’inclusion et de l’environnement. Un travail d’analyse académique, pas une campagne réalisée pour Mastercard."
+          }
+        ]
+      },
+      {
+        "id": "apple-tv",
+        "title": "Apple TV+",
+        "subtitle": "Création d’une stratégie de communication",
+        "category": "Projet académique · Storytelling & transmédia",
+        "result": "",
+        "visualTitle": "MOINS DE CHOIX.\nPLUS DE GOÛT.",
+        "visualLabel": "APPLE TV+",
+        "theme": "tf1",
+        "cover": "./assets-apple-1.jpg",
+        "sections": [
+          {
+            "title": "Le brief",
+            "text": "Imaginer une stratégie de communication pour transformer la qualité reconnue des programmes originaux Apple TV+ en notoriété auprès du grand public français."
+          },
+          {
+            "title": "L’insight",
+            "text": "Face à une offre de streaming abondante, choisir un programme peut devenir une source de fatigue. Notre stratégie prend le contre-pied de cette accumulation en mettant en avant la sélection et la qualité des contenus."
+          },
+          {
+            "title": "Notre big idea",
+            "text": "« Moins de choix, mais plus de goût ». Un territoire créatif qui détourne les codes de la nutrition et de la gastronomie pour raconter la qualité plutôt que la quantité."
+          },
+          {
+            "title": "Une campagne transmédia",
+            "text": "Des propositions d’affichage parodient les messages nutritionnels ; sur les réseaux sociaux, les formats « Avis de nutrition » et « L’ordonnance du médecin » prolongent l’idée pour susciter l’intérêt et l’engagement. Une recommandation académique accompagnée de maquettes, non diffusée par Apple."
+          }
+        ],
+        "media": [
+          {
+            "url": "./assets-apple-28.jpg",
+            "title": "Big idea — Moins de choix, mais plus de goût",
+            "type": "image"
+          },
+          {
+            "url": "./assets-apple-36.jpg",
+            "title": "Affichage — Évitez de grignoter",
+            "type": "image"
+          },
+          {
+            "url": "./assets-apple-38.jpg",
+            "title": "Affichage — Chaque contenu est cuisiné",
+            "type": "image"
+          },
+          {
+            "url": "./assets-apple-41.jpg",
+            "title": "Social media — Avis de nutrition",
+            "type": "image"
+          },
+          {
+            "url": "./assets-apple-42.jpg",
+            "title": "Social media — L’ordonnance du médecin",
+            "type": "image"
+          }
+        ]
+      }
+    ],
+    "book": {
+      "title": "Les récits du sport",
+      "subtitle": "Le sport comme territoire culturel, narratif et émotionnel.",
+      "description": "Une exploration de la manière dont les médias, les marques, les athlètes et les créateurs transforment le sport en expérience culturelle. Mon travail interroge les nouveaux formats, les narrateurs et les mécaniques d’engagement.",
+      "written": "17/20",
+      "oral": "19/20",
+      "pages": "41",
+      "cover": "./assets-livre-cover.jpg",
+      "file": "",
+      "extract": [
+        {
+          "url": "./assets-livre-cover.jpg",
+          "title": "Couverture",
+          "type": "image"
+        },
+        {
+          "url": "./assets-livre-5.jpg",
+          "title": "Sommaire — p. 5",
+          "type": "image"
+        },
+        {
+          "url": "./assets-livre-19.jpg",
+          "title": "Nouveaux formats — p. 19",
+          "type": "image"
+        },
+        {
+          "url": "./assets-livre-29.jpg",
+          "title": "Formats et mécaniques éditoriales — p. 29",
+          "type": "image"
+        },
+        {
+          "url": "./assets-livre-30.jpg",
+          "title": "Recommandations stratégiques — p. 30",
+          "type": "image"
+        }
+      ]
+    },
+    "professional": {
+      "subtitle": "Reworld Media — Cheffe de projet Content to Commerce, 2024–2026. Alternance puis CDD.",
+      "number": "150+",
+      "label": "campagnes éditoriales et digitales pilotées",
+      "title": "Concevoir, coordonner, optimiser.",
+      "description": "De la recommandation éditoriale au déploiement, je contribue à la conception de dispositifs multiplateformes adaptés aux objectifs de marque et aux audiences.",
+      "tasks": [
+        "Contribution aux recommandations social media et éditoriales",
+        "Coordination des équipes éditoriales, sociales et commerciales",
+        "Suivi des performances : engagement, reach, trafic et conversion",
+        "Veille sur les formats émergents et les usages des médias"
+      ]
+    },
+    "skills": [
+      {
+        "tool": "CAPCUT / PREMIERE PRO",
+        "title": "Montage vidéo",
+        "text": "Pratique personnelle du montage, avec un intérêt pour les formats courts, les contenus rythmés et le storytelling sportif."
+      },
+      {
+        "tool": "CANVA / SUITE ADOBE",
+        "title": "Création graphique",
+        "text": "Production de supports digitaux et print, recherche visuelle et adaptation aux univers de marque. Notions de Figma."
+      },
+      {
+        "tool": "SOCIAL MEDIA / ÉDITORIAL",
+        "title": "Stratégie de contenus",
+        "text": "Veille sur les tendances, calendrier éditorial, recommandations de formats et analyse de l’engagement."
+      }
+    ],
+    "creations": [],
+    "experience": [
+      {
+        "dates": "2024 – 2026",
+        "title": "Reworld Media",
+        "text": "Cheffe de projet Content to Commerce · Alternance puis CDD"
+      },
+      {
+        "dates": "2023 – 2024",
+        "title": "Diversidées",
+        "text": "Cheffe de projet junior · Communication print et digitale"
+      },
+      {
+        "dates": "2022 – 2024",
+        "title": "DoohIt",
+        "text": "Cheffe de publicité junior · Coordination et reporting"
+      },
+      {
+        "dates": "2020 – 2022",
+        "title": "Thiriet / Naturalia",
+        "text": "Chargée de communication · Production et réseaux sociaux"
+      }
+    ],
+    "rugby": {
+      "title": "Volontaire · Fédération française de rugby",
+      "text": "Matchs de l’équipe de France au Stade de France, coordination logistique et accueil des publics (2025–2026)."
+    }
+  },
+  "canEdit": false
+}
